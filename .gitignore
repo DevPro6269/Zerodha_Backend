@@ -2,7 +2,6 @@
 node_modules/
 
 # Environment files
-.env
 
 # Log files
 *.log
@@ -16,7 +15,6 @@ node_modules/
 data/
 
 # IDE/editor files
-.vscode/
 .idea/
 
 # macOS system files
@@ -32,3 +30,7 @@ coverage/
 # Miscellaneous files
 *.bak
 *.swp
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
